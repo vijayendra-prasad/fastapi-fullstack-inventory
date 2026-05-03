@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+myenv/
+
+# Environment variables
+.env
+
+# Node modules (React frontend)
+node_modules/
+
+# IDE files (Local system files)
+.vscode/
+.idea/
+
+*.log
